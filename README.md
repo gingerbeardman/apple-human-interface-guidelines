@@ -9,9 +9,7 @@ Feel free to file a new Issue or Pull Request if you find any that are missing.
 - 199x — Inside Macintosh CD-ROMs contain the Human Interface Guidelines in DocViewer format
 
 ### Thanks
-This collection includes document sets from:
+This collection includes documents from:
 - [Mario Guzmán](https://github.com/marioaguzman)
 - [Brendan Donohoe](https://sfba.social/@bpd)
-
-And also to:
 - [Geof Crowl](https://www.geofcrowl.com/blog/articles/2020/2/17/collection-higs/)
