@@ -13,3 +13,4 @@ This collection includes documents from:
 - [Mario Guzmán](https://github.com/marioaguzman)
 - [Brendan Donohoe](https://sfba.social/@bpd)
 - [Geof Crowl](https://www.geofcrowl.com/blog/articles/2020/2/17/collection-higs/)
+- [Marcin Wichary](https://aresluna.org/ui-style-guides/)
